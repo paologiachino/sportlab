@@ -1,5 +1,7 @@
 # Sportlab
 
+> **Replaced by [Zonedose](https://github.com/paologiachino/zonedose).** The frontend moved there with its history and the backend was rebuilt on Orchard Core. This repository is kept for its history only: no new work happens here.
+
 Multi-user web site that collects and analyses a person's sports activities. Data is downloaded from Garmin Connect (Personal API), stored in a local PostgreSQL database and shown in a web interface with dashboards, maps and goals. The data is also available to Claude (through an MCP server) for suggestions and training planning.
 
 Intended use: personal and family, on a homelab, at `sportlab.lacrete.casa`. The project is designed so that it can become public in the future.
